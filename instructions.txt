@@ -28,6 +28,14 @@ git remote add origin https://github.com/rajendranduraiswamy76-dev/docker.git
 
 git remote -v
 
+git init
+git config user.name "Raj"; 
+git config user.email "rajendran.duraiswamy76@gmail.com"; 
+git add .; 
+git commit -m "Initial commit"
+git branch -M main
+git push -u origin main
+
 git remote set-url origin https://github.com/asoknaren/fastapiclassrepo.git
 git remote -v
 
@@ -37,6 +45,15 @@ $env:PATH += ";C:\Users\LENOVO\AppData\Local\Python\pythoncore-3.14-64\Scripts"
 
 uv run python simple_grade.py 
 
+uv run python test_simple_grader.py 
+
+uv run python -m pytest test_simple_grader.py 
+
+uv run notifier.py
+
+--.venv\Scripts\python.exe notifier.py
+
+uv run python -m pytest test_notifier.py
 #-------- LOCAL TESTING --------------------------------
 
 # Terminal 1 – API
